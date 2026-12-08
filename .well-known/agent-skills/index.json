@@ -6,7 +6,7 @@
       "type": "skill-md",
       "description": "Retrieve and parse details about Sarvesh Huddedar's work experience, resume, AI showcase project, and contact coordinates.",
       "url": "https://sarvesh.website/.well-known/agent-skills/get-portfolio/SKILL.md",
-      "digest": "sha256:75b1cc8b64a6313a1fd9521bf6529e867c0e3f96a0b025b249d03140f2c129cc"
+      "digest": "sha256:d2687daf5b560bdbb917315e64a352bcbb408e3a7bfe92ebf47a2fd6a07d6845"
     }
   ]
 }

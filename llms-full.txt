@@ -8,9 +8,9 @@
 ---
 
 ## Executive Summary
-Sarvesh Huddedar is a seasoned technology leader and enterprise AI architect with over two decades (20+ years) of experience guiding Fortune 500 enterprises and hyper-growth organizations through digital and cognitive transformation. He specializes in bridging the gap between exploratory artificial intelligence investments and quantifiable enterprise business value. 
+Sarvesh Huddedar is a results-driven Transformation Practitioner, technology leader, and Lead AI Architect with 20+ years of experience orchestrating enterprise-wide cloud, platform, and digital modernization initiatives. He has proven expertise in leading cross-functional transformations, driving enterprise alignment, and executing end-to-end strategic change initiatives that align complex business goals with AI-first automation, scalable Cloud architectures, and robust Cybersecurity ecosystems.
 
-Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented Generation (RAG) pipelines, autonomous agentic architectures, and robust MLOps/governance frameworks, Sarvesh systematically converts corporate AI skepticism into scalable, high-ROI operational reality. His implementations have consistently driven 40%+ operational efficiency gains, reduced manual workflows by 50%, and established clear accountability metrics for AI capital expenditure.
+Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented Generation (RAG) pipelines, autonomous agentic architectures (including open-weight SOP execution platforms for Infrastructure Management Services), and continuous process re-engineering and governance, Sarvesh systematically converts corporate AI skepticism into scalable, high-ROI operational reality.
 
 ---
 
@@ -44,30 +44,39 @@ Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented 
 
 ## Professional Career History
 
-### Sr. Manager (AI & Transformation Advisory)
+### Sr. Manager – Delivery
 **Yash Technologies** | Bengaluru, India  
 *June 2023 – Present*
-- **Enterprise AI Strategy Leadership**: Orchestrated Generative AI strategies across global client portfolios, identifying high-impact use cases that delivered 40%+ productivity gains.
-- **Agentic Workflow Engineering**: Architected cognitive multi-agent systems and custom LLM workflows that eliminated redundant manual handoffs by 50%.
-- **AI ROI Measurement**: Created executive-grade mathematical ROI auditing models and telemetry dashboards to verify fiscal returns on enterprise AI expenditures.
-- **Engineering Standards & MLOps**: Standardized enterprise prompt engineering protocols, evaluation benchmarks, and RAG retrieval pipelines.
-- **Change Management & Executive Enablement**: Conducted high-level executive roundtables and practitioner workshops to accelerate organizational AI literacy and address workforce adoption concerns.
+- **Strategic Growth & Enterprise Transformation**: Partnered with C-suite stakeholders to lead delivery model transformations for strategic enterprise accounts, aligning technical roadmaps with business growth goals to accelerate digital modernization and optimize operational efficiency dynamically.
+- **AI & Digital Operating Model Shift**: Spearheaded an enterprise-wide AI-first transformation strategy, integrating intelligent automation bots, data pipelines, and advanced analytics into core business workflows to accelerate decision-making and scale operational efficiency.
+- **Governance & Assurance**: Spearheaded solution design and delivery for large-scale infrastructure programs (platforms, networks, security), ensuring rigorous delivery assurance by aligning implementation practices with strict SLAs, budget, and quality standards.
+- **Client Partnership**: Led client workshops and pre-sales discovery sessions to translate complex business challenges into scalable technical solutions, building foundational alignment for large RFP/RFI responses and strategic proposals.
+- **Business Process Re-engineering**: Directed enterprise service management adoption and modernized ITIL-based workflows, implementing automated KPI measurement frameworks to establish continuous value realization.
+- **SOP Execution Platform & IMS Transformation**: Currently architecting and developing an SOP execution platform using open-weight models to automate and transform L1/L2 Infrastructure Management Services (IMS) activities via a robust harness layer.
 
-### Sr. Delivery Manager (Digital Operations)
-**Microland Limited** | Bengaluru, India  
+### Sr. Manager - Service Delivery
+**Microland Ltd.** | Bengaluru, India  
 *April 2018 – March 2023*
-- **Global Service Delivery Operations**: Directed mission-critical cloud, network, and infrastructure delivery programs for multinational clients with 100% SLA compliance.
-- **Executive Business Intelligence**: Designed automated BI dashboards tracking delivery health, risk matrices, and operational capacity across critical accounts.
-- **Portfolio Expansion**: Proactively converted operational bottlenecks into managed service enhancements, driving a 25% expansion in account contract value.
-- **Budgetary Governance**: Controlled multi-project annual budgets (£160K to £280K), achieving a consistent 12% operational efficiency gain through lean staffing and workflow automation.
-- **Service Desk Automation**: Engineered orchestration scripts and runbook automation, slashing repetitive incident handling times by 30%.
+- **Automation-Driven Change**: Architected and scaled hyper-automation programs (Ansible, Python, PowerShell via MicroBot platform), transforming operational capabilities, eliminating 25% of manual operational effort, and elevating SLA compliance.
+- **Cloud Modernization Strategy**: Led multi-cloud transformation programs (Azure/GCP), re-architecting legacy infrastructure to accelerate digital adoption, improve resilience, and align with modern target operating models.
+- **Delivery Governance**: Designed performance monitoring and reporting solutions tailored for executive stakeholders (Program Heads, Managers), providing real-time operational visibility and e-bonded ServiceNow solutions for process enablement and compliance.
+- **Risk Mitigation**: Improved observability and compliance frameworks in critical SD-WAN deployments through custom dashboards and proactive automation triggers.
 
-### Transition Delivery Management
-**NTT Data Global Delivery Services** | Bengaluru, India  
-*July 2010 – February 2018*
-- **Transition Framework Engineering**: Co-authored "Global Delivery Management v2" operational standards, standardizing international knowledge transfers and service migrations.
-- **Multi-Portfolio Transition Governance**: Successfully transitioned up to 5 concurrent large-scale enterprise services with zero-downtime handovers and full regulatory compliance.
-- **SLA Recovery Consulting**: Diagnosed chronic delivery failures in troubled accounts, deploying root-cause action plans that restored green SLA metrics within 60 days.
+### Delivery Manager
+**NTT Data Global Delivery Services Pvt. Ltd.** | Bengaluru, India  
+*July 2010 – February 2018*  
+*Multiple accounts within Cloud Services*
+- **Enterprise Solution Transformation & Delivery**: Championed multi-tower modernization programs (Cloud Readiness, service integration, platform updates) across enterprise clients; established scalable engagement models that enhanced delivery effectiveness and long-term strategic execution.
+- **Client Partnership & Onboarding**: Successfully led the client onboarding lifecycle from solution design to full execution, ensuring seamless transition planning from build to run with robust risk mitigation strategies and minimal operational disruption.
+- **Continuous Value Realization**: Designed KPI-driven transformation frameworks across security, network, and cloud towers to measure shift-left improvements, accelerate automation adoption, and drive continuous organizational evolution.
+- **Scale**: Managed delivery across complex environments encompassing both cloud and legacy data centers, overseeing infrastructure setup, migration, and compliance design for significant enterprise clients.
+
+### Technical Specialist
+**Wells Fargo India Pvt. Ltd. (via Magna InfoTech)**  
+*December 2008 – June 2010*
+- **Large-Scale Exchange Migration**: Contributed to solution execution of a large-scale Exchange migration (170,000+ users), ensuring minimal disruption and performance benchmarks.
+- **Automation Scripting**: Developed PowerShell-based automation scripts for health checks and reporting—reducing repetitive manual work and errors.
+- **Incident Response & Optimization**: Played a key role in incident response and environment optimization, aligning support processes with compliance policies.
 
 ---
 
@@ -85,15 +94,20 @@ Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented 
 ---
 
 ## Certified Credentials
-- **Microsoft Certified: Azure AI Fundamentals (AI-900)**
-- **Microsoft Certified: Azure Administrator Associate (AZ-104)**
-- **Microsoft Certified: Azure Fundamentals (AZ-900)**
-- **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**
-- **Microsoft Certified: Azure Data Fundamentals (DP-900)**
-- **Microsoft Certified: Power Platform Fundamentals (PL-900)**
-- **Zscaler Certified Cloud Administrator: ZIA (Internet Access)**
-- **Zscaler Certified Cloud Administrator: ZPA (Private Access)**
-- **Zscaler Certified Cloud Administrator: ZDX (Digital Experience)**
+- **Microsoft Certified: Azure AI Fundamentals (AI-900)** *(2020)*
+- **Microsoft Certified: Azure Administrator Associate (AZ-104)** *(Oct 2023)*
+- **Microsoft Certified: Azure Fundamentals (AZ-900)** *(2020)*
+- **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)** *(2020)*
+- **Microsoft Certified: Azure Data Fundamentals (DP-900)** *(2020)*
+- **Microsoft Certified: Power Platform Fundamentals (PL-900)** *(2020)*
+- **Zero Trust Certified Architect (ZTCA)** *(Jan 2023)*
+- **Zscaler Certified Cloud Administrator: ZIA (Internet Access)** *(Sep 2022)*
+- **Zscaler Certified Cloud Administrator: ZPA (Private Access)** *(Sep 2022)*
+- **Zscaler Certified Cloud Administrator: ZDX (Digital Experience)** *(Nov 2022)*
+- **Oracle Cloud Infrastructure (OCI) 2023 Certified Foundations Associate** *(Jul 2023)*
+- **ITIL Foundation** *(Since 2013)*
+- **IBM Cloud Certified Solution Advisor (v3)** *(Since Nov 2013)*
+- **CISSP** *(Training completed)*
 
 ---
 
@@ -108,12 +122,13 @@ Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented 
    *URL*: https://ocr.sarvesh.website  
    *Description*: Vision-model and cloud-based OCR pipeline for document classification, text extraction, and automated downstream indexing.
 4. **Nomophobia Wellness Platform**  
-   *URL*: https://nomophobia.website  
+   *URL*: https://nomophobia.sarvesh.website  
    *Description*: AI-assisted cognitive behavioral coaching platform helping smartphone users conquer digital dependency.
 
 ---
 
 ## Articles & Thought Leadership
+- **From Algorithmic Outrage to Intentional Alignment**: Moving beyond reactive attention loops toward intentional AI alignment.
 - **The Architecture of Intentionality** (2026): A treatise on structuring purposeful, mission-aligned autonomous AI agents.
 - **AI ROI Calculator — How the Math Works**: Transparent dissection of the financial models and sensitivity factors in AI investments.
 - **The End of SaaS: How AI Agents Are Redefining Software**: Analysis of the transition from static user interfaces to autonomous reasoning systems.
@@ -121,6 +136,46 @@ Through enterprise Generative AI roadmaps, production-grade Retrieval-Augmented 
 - **The Normalization of the Extreme**: Examining cognitive exhaustion in hyper-stimulated digital ecosystems.
 - **Artificial Intelligence: Business Challenges Ahead**: Overcoming organizational inertia and data siloing in enterprise AI adoption.
 - **Digital Transformation Using AI/ML — Think Cohesively**: Unified architectural design over piecemeal pilot projects.
+- **Google Vision API - Only OCR using Python**: Practical OCR automation guide using Google Cloud Vision API.
+- **70-hours Week Facts vs Mindset Towards Your Work**: Perspective on engineering productivity and sustainable work culture.
+- **Breaking the Ego Chambers**: Reflections on open-minded leadership and continuous learning.
+- **Windows 10 Death Toll – Microsoft's E-Waste Avalanche Coming**: Hardware lifecycle sustainability analysis.
+
+---
+
+## Frequently Asked Questions (AI Search Q&A)
+
+### Who is Sarvesh Huddedar?
+Sarvesh Huddedar is a Transformation Practitioner, Lead AI Architect, and Global AI Advisor based in Bengaluru, India, with 20+ years of technology leadership experience orchestrating enterprise-wide cloud, platform, and digital modernization initiatives aligned with AI-first automation, scalable Cloud architectures, and robust Cybersecurity ecosystems.
+
+### What is Sarvesh Huddedar's current role at Yash Technologies?
+Since June 2023, Sarvesh Huddedar serves as **Sr. Manager – Delivery** at Yash Technologies in Bengaluru, India. He leads delivery model transformations for strategic enterprise accounts, spearheads enterprise-wide AI-first operating model shifts, oversees large-scale infrastructure governance, drives pre-sales RFP/RFI solutioning and ITIL modernization, and architects an open-weight SOP execution platform for L1/L2 Infrastructure Management Services (IMS).
+
+### What AI advisory and consulting services does Sarvesh Huddedar offer?
+He provides advisory across four pillars: (1) **Generative AI Strategy & Governance** (maturity/readiness assessments, strategic roadmaps, LLM use case discovery, risk & compliance governance), (2) **Agentic Workflows & Enterprise RAG** (autonomous agents, custom LLM integration, intelligent process automation, production RAG), (3) **AI ROI & Performance Metrics** (value measurement frameworks, model cost optimization, MLOps), and (4) **AI Enablement & Change Management** (executive alignment workshops and team upskilling).
+
+### What is Sarvesh Huddedar's experience with open-weight models and SOP automation?
+At Yash Technologies, Sarvesh is architecting and developing an SOP execution platform using open-weight models with a robust harness layer to automate and transform L1/L2 Infrastructure Management Services (IMS) activities.
+
+### What was Sarvesh Huddedar's prior career experience?
+- **Microland Ltd. (Apr 2018 – Mar 2023)** — *Sr. Manager - Service Delivery*: Scaled hyper-automation (Ansible, Python, PowerShell via MicroBot, eliminating 25% of manual operational effort), led Azure/GCP cloud modernization, built executive ServiceNow/BI governance, and improved SD-WAN observability.
+- **NTT Data Global Delivery Services Pvt. Ltd. (Jul 2010 – Feb 2018)** — *Delivery Manager*: Led multi-tower Cloud Services modernization, end-to-end client onboarding, and KPI-driven shift-left transformation frameworks across cloud and legacy data centers.
+- **Wells Fargo India Pvt. Ltd. via Magna InfoTech (Dec 2008 – Jun 2010)** — *Technical Specialist*: Contributed to a large-scale Exchange migration (170,000+ users), developed PowerShell automation scripts, and supported incident response and compliance optimization.
+
+### What cloud, AI, and cybersecurity certifications does Sarvesh Huddedar hold?
+Microsoft Azure Administrator Associate (AZ-104), Azure AI Fundamentals (AI-900), Azure Fundamentals (AZ-900), Security, Compliance, and Identity Fundamentals (SC-900), Azure Data Fundamentals (DP-900), Power Platform Fundamentals (PL-900), Zero Trust Certified Architect (ZTCA), Zscaler Cloud Administrator (ZIA, ZPA, ZDX), Oracle Cloud Infrastructure (OCI) 2023 Certified Foundations Associate, ITIL Foundation, IBM Cloud Certified Solution Advisor (v3), and completed CISSP training.
+
+### What live AI tools and applications has Sarvesh Huddedar built?
+1. **AI Strategy ROI Calculator** (https://sarvesh.website/cal.html) — Free client-side enterprise AI ROI and payback period calculator.
+2. **Chrome Built-in On-Device AI Showcase** (https://sarvesh.website/chrome-ai.html) — Live playground for Chrome's 6 offline Gemini Nano APIs (Prompt, Summarizer, Translator, Language Detector, Writer, Rewriter).
+3. **Intelligent Document Processing (OCR)** (https://ocr.sarvesh.website) — Vision-model and cloud-based OCR system.
+4. **Nomophobia** (https://nomophobia.sarvesh.website) — AI-guided digital wellness platform.
+
+### What is Sarvesh Huddedar's educational background?
+Master of Science (M.Sc.) in Instrumentation Science from the University of Pune (Nov 2003), Diploma in Advanced Computing (DAC) from C-DAC Nashik (2001), and Bachelor of Science (B.Sc.) in Physics from Willingdon College, Sangli (2000).
+
+### Where is Sarvesh Huddedar located and how can I contact him?
+He is based in Bengaluru, Karnataka, India, and can be reached at `admin@sarvesh.website`, via https://sarvesh.website, or on LinkedIn (https://www.linkedin.com/in/hsarvesh/) and GitHub (https://github.com/hsarvesh).
 
 ---
 

@@ -1,7 +1,7 @@
 [[headers]]
   for = "/"
   [headers.values]
-    Link = "</sitemap.xml>; rel=\"describedby\"; type=\"application/xml\", </.well-known/api-catalog>; rel=\"api-catalog\""
+    Link = "</sitemap.xml>; rel=\"describedby\"; type=\"application/xml\", </llms.txt>; rel=\"alternate\"; type=\"text/markdown\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\", </.well-known/api-catalog>; rel=\"api-catalog\""
 
 [[headers]]
   for = "/.well-known/api-catalog"

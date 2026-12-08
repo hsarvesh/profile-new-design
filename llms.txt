@@ -1,10 +1,10 @@
 # Sarvesh Huddedar — Lead AI Architect & Generative AI Specialist
 
-> Global AI Advisor and Enterprise Transformation Architect with 20+ years of technology leadership experience. Specializes in Enterprise Generative AI Strategy, Autonomous Agentic Workflows, Production RAG Architectures, and AI Return on Investment (ROI) Frameworks. Based in Bengaluru, India.
+> Global AI Advisor and Transformation Practitioner with 20+ years of technology leadership experience orchestrating enterprise-wide cloud, platform, and digital modernization initiatives. Aligns complex business goals with AI-first automation, scalable Cloud architectures, robust Cybersecurity ecosystems, and AI Return on Investment (ROI) Frameworks. Based in Bengaluru, India.
 
 ## Core Information
 - **Full Name**: Sarvesh Huddedar
-- **Current Role**: Sr. Manager (AI & Transformation Advisory), Yash Technologies
+- **Current Role**: Sr. Manager – Delivery, Yash Technologies
 - **Location**: Bengaluru, Karnataka, India
 - **Primary Website**: https://sarvesh.website
 - **Email**: admin@sarvesh.website
@@ -20,14 +20,17 @@
 - **AI ROI & Financial Modeling**: Quantifying productivity gains, computing token/inference costs, and establishing value measurement frameworks.
 - **On-Device / Client-Side AI**: Private, zero-cost, zero-latency inference using Chrome Built-in AI (Gemini Nano) and WebAssembly.
 - **MLOps & Engineering Best Practices**: Evaluation pipelines, prompt optimization, guardrails, and model lifecycle governance.
+- **Cloud Modernization & Cybersecurity**: Multi-cloud architecture (Azure, GCP, OCI, IBM Cloud), Zero Trust (Zscaler ZIA/ZPA/ZDX, ZTCA), SD-WAN, and ITIL/ServiceNow transformation.
+- **Open-Weight SOP Automation**: Architecting SOP execution platforms with open-weight models and harness layers for L1/L2 Infrastructure Management Services (IMS).
 
 ## Featured Tools & Playgrounds
 - [AI Strategy ROI Calculator](https://sarvesh.website/cal.html): Interactive client-side tool to calculate ROI, payback period, and operational savings from enterprise AI deployments.
 - [Chrome Built-in On-Device AI Showcase](https://sarvesh.website/chrome-ai.html): Live browser-based playground demonstrating Chrome's 6 native AI APIs (Prompt API / Gemini Nano, Summarizer, Translator, Language Detector, Writer, Rewriter).
 - [Intelligent Document Processing (OCR)](https://ocr.sarvesh.website): AI-powered document digitization and structured data extraction.
-- [Nomophobia](https://nomophobia.website): AI-guided digital wellness platform helping users balance screen time.
+- [Nomophobia](https://nomophobia.sarvesh.website): AI-guided digital wellness platform helping users balance screen time.
 
 ## Key Publications & Articles
+- [From Algorithmic Outrage to Intentional Alignment](https://www.linkedin.com/pulse/from-algorithmic-outrage-intentional-alignment-sarvesh-huddedar-6cqje/): Moving beyond reactive attention loops toward intentional AI systems.
 - [The Architecture of Intentionality](https://www.linkedin.com/posts/hsarvesh_the-architecture-of-intentionality-ugcPost-7489572555721392128-5IrI/): Designing purposeful, autonomous cognitive systems.
 - [AI ROI Calculator — How the Math Works](https://www.linkedin.com/pulse/ai-roi-calculator-sarvesh-huddedar-q49ef/): Mathematical models for measuring enterprise AI ROI.
 - [The End of SaaS: How AI Agents Are Redefining Software](https://www.linkedin.com/pulse/end-saas-how-ai-agents-redefining-software-sarvesh-huddedar-1n32c/): Shift from static subscription software to autonomous goal-directed agents.
@@ -35,13 +38,18 @@
 - [The Normalization of the Extreme: Navigating the Digital Attention Economy](https://www.linkedin.com/pulse/normalization-extreme-navigating-digital-attention-economy-huddedar-zsdyf/): Human-centric technology ethics.
 
 ## Professional Certifications
-- Microsoft Certified: Azure Artificial Intelligence Fundamentals (AI-900)
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Microsoft Certified: Azure Cloud Fundamentals (AZ-900)
-- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)
-- Microsoft Certified: Azure Data Fundamentals (DP-900)
-- Microsoft Certified: Power Platform Fundamentals (PL-900)
-- Zscaler Certified Cloud Administrator: ZIA, ZPA, and ZDX
+- Microsoft Certified: Azure Artificial Intelligence Fundamentals (AI-900) (2020)
+- Microsoft Certified: Azure Administrator Associate (AZ-104) (Oct 2023)
+- Microsoft Certified: Azure Cloud Fundamentals (AZ-900) (2020)
+- Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900) (2020)
+- Microsoft Certified: Azure Data Fundamentals (DP-900) (2020)
+- Microsoft Certified: Power Platform Fundamentals (PL-900) (2020)
+- Zero Trust Certified Architect (ZTCA) (Jan 2023)
+- Zscaler Certified Cloud Administrator: ZIA (Sep 2022), ZPA (Sep 2022), and ZDX (Nov 2022)
+- Oracle Cloud Infrastructure (OCI) 2023 Certified Foundations Associate (Jul 2023)
+- ITIL Foundation (Since 2013)
+- IBM Cloud Certified Solution Advisor (v3) (Since Nov 2013)
+- CISSP (Training Completed)
 
 ## Full Context File
 - For full resume, deep technical methodologies, and architectural details, see: https://sarvesh.website/llms-full.txt
